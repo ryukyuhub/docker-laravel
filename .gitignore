@@ -1,0 +1,34 @@
+# Laravel + Docker開発環境用 .gitignore
+
+# Docker関連データディレクトリ
+data/*
+maildir/*
+!.gitkeep
+
+# IDE設定
+.vscode/*
+.idea/
+*.swp
+*.swo
+
+# Laravel機密情報
+.env
+.env.*
+!.env.example
+
+# Laravel依存関係とキャッシュ
+/html/vendor/
+/html/node_modules/
+/html/storage/logs/*.log
+/html/storage/framework/cache/*
+/html/storage/framework/sessions/*
+/html/storage/framework/testing/*
+/html/storage/framework/views/*
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# 一時ファイル
+/tmp/*
+!/tmp/.gitkeep
